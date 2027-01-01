@@ -1,0 +1,19 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated runtime files
+logs/
+*.log
+
+# Local datasets
+data/raw/
+data/processed/
